@@ -19,6 +19,21 @@ A full-stack ordering site in English and Arabic: menu, cart, checkout and an ad
 
 **Built with:** Next.js, TypeScript, PostgreSQL, Prisma, NextAuth, Redux Toolkit, Tailwind CSS
 
+### ASME AASTMT Aswan · [Live site](https://asmeaswan.dev)
+The website of a university engineering section: public pages, competition registration, a members' portal with live updates, and admin dashboards.
+
+**Built with:** React, Tailwind CSS, Express, MongoDB, Socket.io
+
+### Mohamed Mohsen Comedy Night · [Live site](https://mohsen-comedy-aswan.vercel.app)
+Arabic ticketing for a stand-up show in Aswan: booking, payment review, QR tickets and check-in at the door. Each ticket admits one person, even with two scanners running.
+
+**Built with:** Next.js, TypeScript, PostgreSQL, Supabase, Tailwind CSS
+
+### Abdelkader Hijama · [Live site](https://abdelkader-hijama.vercel.app)
+An animated Arabic website for a cupping therapist, with step-by-step booking through WhatsApp.
+
+**Built with:** Next.js, TypeScript, GSAP, Three.js
+
 ### [Emotion Classification App](https://github.com/Yousef3la2/emotion-classification-app) · [Live demo](https://emotion-classification-app-odc.streamlit.app/)
 Upload a photo of a face and a convolutional neural network picks one of seven emotions. The demo sleeps when unused, so it may ask you to wake it first.
 
