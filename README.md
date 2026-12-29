@@ -39,7 +39,7 @@ Upload a photo of a face and a convolutional neural network picks one of seven e
 
 **Built with:** Python, TensorFlow/Keras, Streamlit
 
-### [SalahTime](https://github.com/Yousef3la2/Salaah_Schedule_React)
+### [SalahTime](https://github.com/Yousef3la2/Salaah_Schedule_React) · [Live demo](https://yousef3la2.github.io/Salaah_Schedule_React/)
 Daily prayer times for the governorates of Egypt, with a countdown to the next prayer.
 
 **Built with:** React, Material UI, Aladhan API
